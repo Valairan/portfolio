@@ -3,276 +3,249 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="robots" content="index, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valairan — Games by Daryl Valairan</title>
+    <meta name="description" content="Indie games by Daryl Valairan: Corgi Kickoff, a 3v3 online corgi soccer game, and Conquest. Plus official merch.">
+    <meta name="theme-color" content="#0d0e12">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Valairan — Games by Daryl Valairan">
+    <meta property="og:description" content="Corgi Kickoff: 3v3 online corgi soccer. Out-bark, out-bounce, out-cute.">
+    <meta property="og:image" content="https://valairan.tech/assets/Main.png">
+    <meta property="og:url" content="https://valairan.tech/">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
-        rel="stylesheet">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DARYL VALAIRAN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <!-- Calendly badge widget begin -->
-    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-    <script
-        type="text/javascript">window.onload = function () { Calendly.initBadgeWidget({ url: 'https://calendly.com/darylvalairan/discuss-things-with-me', text: 'Schedule time with me', color: '#0069ff', textColor: '#ffffff' }); }</script>
-    <!-- Calendly badge widget end -->
-    <div id="mobile-message" class="mobile-message ">
-        <p>This site is best viewed on a desktop. Please switch to a desktop for the best experience.</p>
-    </div>
-    <div class="main-content">
-        <nav class="dot-nav">
-            <a href="#section1" class="dot"></a>
-            <a href="#section2" class="dot"></a>
-            <a href="#portfolio" class="dot"></a>
-        </nav>
-        <div class="gradient">
-            <div class="section " style="background-image: url(./assets/Main.png); background-size:100% 100%;"
-                id="section1">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-                <div class="sticky-bottom fs-large" style="bottom: 128px; background-color: #00000077 ;">
-                    Corgi Kickoff<br>
-                    Coming Soon<br><br>
-                    <div class="tab-buttons">
-                        <button style="background: #00000000; border: none !important;"><img
-                                src="assets/SteamPadding.png" class="button-twin"
-                                style="border-radius: 0.64vw 0px 0px 0.64vw;"></button>
-                        <button style="background: #00000000; border: none !important;"><img
-                                src="assets/NintendoSwitch.png" class="button-twin"
-                                style="border-radius: 0px 0.64vw 0.64vw 0px;"></button>
-                    </div>
-                </div>
-                <div class="sticky-bottom  fs-large">
-                    <div class="groShrin">
-                        <a href="#portfolio">
-                            Scroll down for portfolio
-                        </a>
-                    </div>
-                </div>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="#top" class="brand" aria-label="Valairan, back to top">VALAIRAN</a>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <a href="#games">Games</a>
+                <a href="#shop">Shop</a>
+                <a href="#apps">Apps</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-button" id="cart-open" type="button" hidden aria-label="Open cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0-.01 M18 20a1 1 0 1 0 0-.01" /></svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+                    <span></span><span></span>
+                </button>
             </div>
-            <div class="section " style="background-image: url(./assets/conquest.png); background-size:100% 100%;"
-                id="section2">
-
-                <div class="sticky-bottom fs-large" style="bottom: 128px; background-color: #00000077 ;">
-                    Coming Soon<br><br>
-                    <div class="tab-buttons">
-                        <button style="background: #00000000; border: none !important;"><img
-                                src="assets/SteamPadding.png" class="button-twin"
-                                style="border-radius: 0.64vw 0px 0px 0.64vw;"></button>
-
-                    </div>
-                </div>
-                <div class="sticky-bottom  fs-large">
-                    <div class="groShrin">
-                        <a href="#portfolio">
-                            Scroll down for portfolio
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section  " style="overflow: hidden;" id="portfolio">
-                <div class="top-fixed">Daryl Valairan - Full Stack Developer</div>
-                <div class="content fs-large">
-                    <div class="tabs-parent" style="color: #000000;">
-                        <div class="tabs tabbed-section">
-                            <div class="tab-buttons">
-                                <button class="tab-button active" data-tab="tab1">Experience</button>
-                                <button class="tab-button" data-tab="tab2">Projects</button>
-                                <button class="tab-button" data-tab="tab3">Education</button>
-                            </div>
-                        </div>
-                        <div class="tabbed-section" style="font-size: 1.1vh;">
-                            <div class="tab-pane active tab-content" id="tab1">
-                                <h2 style="color: #fff;">In short, if you want to build anything React, get in touch.</h2>
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-                                    <h3>Software Developer && Team Lead - Tiramesu.ca — Jan 2025 </h3>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        Currently leading a team of developers, in the design, architecture and
-                                        development of the Tiramesu.ca Rideshare platform,
-                                        including research, development, implementation, and security, providing expert
-                                        knowledge in end-to-end security,
-                                        cybersecurity and PCI DSS compliance.
-                                        <br>
-                                        <a href="http://tiramesu.ca/" target="_blank"
-                                            style="color: #C23B23;">[http://tiramesu.ca/]</a>
-
-                                    </div>
-                                </div>
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <h3>Full Stack Software Developer - ModiFace — May 2022 - July 2024 </h3>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        As a full-stack developer at Modiface, I specialized in creating immersive
-                                        websites
-                                        with advanced generative AI models for language and image processing. I lead AR
-                                        projects
-                                        focusing on face and hair renderings, refining templates for one-stop AR product
-                                        generation.
-                                        I also developed shader code for AR applications resulting in a much more
-                                        realistic rendering
-                                        of makeup. In a scrum-style environment, I collaborated with my team using tools
-                                        like Jira, ServiceNow, and Notion.
-                                        <br>
-                                        <a href="https://www.loreal.com/en/articles/science-and-technology/beauty-genius/"
-                                            target="_blank"
-                                            style="color: #C23B23;">[https://www.loreal.com/en/articles/science-and-technology/beauty-genius/]</a>
-
-                                    </div>
-                                </div>
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <h3>
-                                        Software Developer Intern - Tata Consultancy Services — May 2021 - June 2021
-                                    </h3>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        I lead projects and my team in developing Indoor Navigation, Autorepair, and
-                                        other AR
-                                        products aspart of the CBOT laboratory team, using Unity, Vuforia, and
-                                        Placenote.
-                                        I also developed the AR pipeline for storing location data efficiently in the
-                                        cloud.
-                                        Indoor Navigation was my own idea that was absorbed into the company after my
-                                        participation in Inframind 2019.
-                                        <br>
-                                        <a href="https://smvec.ac.in/tcs-inframind-2019/" target="_blank"
-                                            style="color: #C23B23;">[https://smvec.ac.in/tcs-inframind-2019/]</a>
-
-                                    </div>
-                                </div>
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <h3> Full Stack Developer - Sri Aurobindo Society - 2018 - 2021</h3>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        As a full-stack developer, I lead a team building an android and iOS application
-                                        to track when school students were picking up vices.
-                                        The work my team and my leadership did with this non-profit led to a sharp 20%
-                                        drop in the number of students picking up smoking and
-                                        15% drop in the number of students consuming alcohol. This is the project I am
-                                        most proud of.
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-
-                        <!-- ------------------------------------------------------- -->
-                        <div class="tabbed-section" style="font-size: 1vh;">
-
-                            <div class="tab-pane tab-content" id="tab2">
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <h2>FlatSwap</h2>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        My attempt to tackle the housing market. Current tenants can list their current
-                                        apartment to find a lease takeover, or a sublet.
-                                        <br>
-                                        [React Native, PHP, Laravel, Aws λ, MongoDB, Jenkins]
-                                        <br>
-                                        <a href="https://github.com/Valairan/FlatSwap" target="_blank"
-                                            style="color: #ff0000;">[https://github.com/Valairan/FlatSwap]</a>
-
-                                    </div>
-                                </div>
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <h2>Corgi Kickoff</h2>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        Step onto the most adorable soccer field ever with Corgi Kickoff! Play as one of
-                                        six
-                                        fluffy, energetic corgi puppies in this fast-paced, online multiplayer game.
-                                        Team up
-                                        in
-                                        3v3 matches where your goal is to out-bark, out-bounce, and out-cute your
-                                        opponents!
-                                        Each pup is brimming with personality, from their wiggly tails to their floppy
-                                        ears,
-                                        and
-                                        every goal is a celebration of pure puppy joy.
-                                        <br>
-                                        [Unity, C#, Aws λ, MongoDB, GitLab CI/CD]
-                                        <a href="https://valairan.itch.io/corgi-kickoff" target="_blank"
-                                            style="color: #ff0000;">[https://valairan.itch.io/corgi-kickoff]</a>
-                                        <br>
-                                        <a href="#section1" style="color: #ff0000;">[Corgi Kickoff]</a>
-
-                                    </div>
-                                </div>
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <h2>Conquest</h2>
-                                    <div style="padding-left: 16px; padding-right: 16px;">
-                                        A third person shooter inspired by Age of Empires. Build your army and take over other players to win.
-                                        <br>
-                                        [Unity, C#, Aws λ, MongoDB, GitLab CI/CD]
-                                        <a href="https://valairan.itch.io/corgi-kickoff" target="_blank"
-                                            style="color: #ff0000;"></a>
-                                        <br>
-                                        <a href="#section2" style="color: #ff0000;">[Conquest]</a>
-
-                                    </div>
-                                </div>
-
-
-                            </div>
-                        </div>
-
-
-                        <!-- ------------------------------------------------------- -->
-
-                        <div class="tabbed-section" style="font-size: 1.5vh;">
-
-                            <div class="tab-pane tab-content" id="tab3">
-                                <div
-                                    style="background-color: #ffffff; padding-left: 4px; padding-right: 4px;  margin-top: 8px; border-radius: 4px; filter: drop-shadow(0px 5px 7px #000000);">
-
-                                    <b>Georgian College</b> — Diploma, Mobile Application Development, 2022
-                                    <br><br><b>Pondicherry University</b> — Bachelor of Technology, Computer
-                                    Science and Engineering, 2021
-                                    <br><br><b>Petit Seminaire Higher Secondary School</b> — Higher Secondary, 2017
-                                    <br><br><b>Petit Seminaire Higher Secondary School</b> — Secondary School Leaving
-                                    Certificate, 2015
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="sticky-bottom fs-large">
-                    <div>
-                        <a href="assets/resume.docx" download>
-                            <button>Download Resume</button>
-                        </a>
-                    </div>
-                    <a href="https://github.com/Valairan" target="_blank"><img src="assets/github.png"
-                            class="fav-icon"></a>
-                    <a href="https://www.linkedin.com/in/valairan/" target="_blank"><img src="assets/linkedin.png"
-                            class="fav-icon"></a>
-                    <a href="https://store.steampowered.com/" target="_blank"><img src="assets/steam.png"
-                            class="fav-icon"></a>
-                    <a href="mailto:darylvalairan@outlook.com" target="_blank"><img src="assets/email.png"
-                            class="fav-icon"></a><br>
-                </div>
-            </div>
-
         </div>
-    </div>
+    </header>
 
-    </div>
+    <main id="main">
+        <!-- ===================== GAMES: full-screen panels ===================== -->
+        <!-- Each panel fills the screen minus a strip at the bottom, so the next one peeks in.
+             To add a game: copy one <article class="panel"> block. -->
+        <section class="showcase" id="top" aria-label="Games">
+            <span id="games" class="anchor"></span>
 
+            <article class="panel">
+                <img class="panel-art" src="assets/Main.png" width="1232" height="706" fetchpriority="high"
+                    alt="Corgi Kickoff key art: corgis in soccer jerseys chasing a ball while a referee corgi holds up a red card.">
+                <div class="panel-content">
+                    <p class="eyebrow"><span class="dot-live"></span>Corgi Kickoff · in development</p>
+                    <h1><span class="nowrap">Out-bark.</span> <span class="nowrap">Out-bounce.</span> <span class="accent nowrap">Out-cute.</span></h1>
+                    <p class="lede">
+                        Pick one of six fluffy, wildly energetic corgis and team up in fast-paced 3v3 soccer online.
+                        Every goal is a celebration of pure puppy joy.
+                    </p>
+                    <div class="cta-row">
+                        <!-- When the Steam page is live, replace this <span> with:
+                             <a class="btn btn-primary" href="https://store.steampowered.com/app/YOUR_APP_ID/" target="_blank" rel="noopener">Wishlist on Steam</a> -->
+                        <span class="btn btn-primary btn-static">Coming soon to Steam</span>
+                        <a class="btn btn-glass" href="#shop">Get the merch</a>
+                    </div>
+                    <ul class="platforms" aria-label="Other platforms">
+                        <li><span class="platform-name">Nintendo Switch</span><span class="soon">Coming soon</span></li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="panel panel-dark">
+                <img class="panel-art" src="assets/conquest.png" width="2560" height="1440" loading="lazy" alt="Conquest logo">
+                <div class="panel-content">
+                    <p class="eyebrow"><span class="dot-live"></span>Conquest · in development</p>
+                    <h2>Build an army. <span class="accent nowrap">Take the map.</span></h2>
+                    <p class="lede">
+                        A third-person shooter with Age of Empires in its DNA. Build your army, push across the map
+                        and take over the other players to win.
+                    </p>
+                    <ul class="platforms" aria-label="Platforms">
+                        <li><span class="platform-name">Steam</span><span class="soon">Coming soon</span></li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+<!-- ===================== SHOP ===================== -->
+        <section class="section section-alt" id="shop">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="kicker">Shop</p>
+                    <h2>Corgi Kickoff merch</h2>
+                    <p class="section-sub">Printed on demand and shipped to you. Every order helps fund the games.</p>
+                </div>
+
+                <!-- Live Shopify products render here when site.config.js has a Shopify domain. -->
+                <div class="product-grid" id="shop-live" hidden aria-live="polite"></div>
+
+                <!-- Fallback: shown when Shopify isn't configured or can't be reached. -->
+                <div class="product-grid" id="shop-fallback">
+                    <a class="product reveal" href="https://www.etsy.com/ca/listing/1785057685/hooded-sweatshirt-corgi-kickoff" target="_blank" rel="noopener">
+                        <div class="product-media"><img src="assets/CorgiHoodie.jpg" width="1200" height="1200" loading="lazy" alt="Pink hoodie with a Corgi Kickoff corgi on the chest"></div>
+                        <div class="product-body">
+                            <h3>Corgi Kickoff Hoodie</h3>
+                            <p>A cosy hoodie with a very good boy on it. More colours on the listing.</p>
+                            <span class="product-cta">View on Etsy →</span>
+                        </div>
+                    </a>
+                    <a class="product reveal" href="https://www.etsy.com/ca/listing/1785057749/corgi-kickoff-sticker" target="_blank" rel="noopener">
+                        <div class="product-media"><img src="assets/CorgiSticker.jpg" width="1200" height="1200" loading="lazy" alt="Corgi Kickoff sticker"></div>
+                        <div class="product-body">
+                            <h3>Corgi Stickers</h3>
+                            <p>Corgis stick to everything. So do these.</p>
+                            <span class="product-cta">View on Etsy →</span>
+                        </div>
+                    </a>
+                    <a class="product reveal" href="https://www.etsy.com/ca/listing/1788057981/corgi-kickoff-desk-mat" target="_blank" rel="noopener">
+                        <div class="product-media"><img src="assets/deskmat.jpg" width="1200" height="1200" loading="lazy" alt="Large Corgi Kickoff desk mat"></div>
+                        <div class="product-body">
+                            <h3>Large Desk Mat</h3>
+                            <p>Instant aim accuracy boost. Probably.</p>
+                            <span class="product-cta">View on Etsy →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <p class="shop-footnote" id="etsy-link" hidden>
+                    Prefer Etsy? <a href="#" target="_blank" rel="noopener">Find the same merch in the Etsy shop →</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===================== APPS ===================== -->
+        <section class="section" id="apps">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <p class="kicker">Apps &amp; projects</p>
+                    <h2>Other things I've made</h2>
+                </div>
+                <div class="app-grid">
+                    <a class="app-card reveal" href="yinyue/">
+                        <img class="app-icon" src="yinyue/assets/icon.png" width="56" height="56" alt="">
+                        <div>
+                            <h3>Yinyue</h3>
+                            <p>A lightweight, keyboard-driven music player for Jellyfin and local files, on Windows and macOS.</p>
+                            <span class="app-cta">Download →</span>
+                        </div>
+                    </a>
+                    <a class="app-card reveal" href="https://github.com/Valairan/FlatSwap" target="_blank" rel="noopener">
+                        <div class="app-icon app-icon-text" aria-hidden="true">FS</div>
+                        <div>
+                            <h3>FlatSwap</h3>
+                            <p>Lease takeovers and sublets: current tenants list their apartment so someone can take it over.</p>
+                            <span class="app-cta">GitHub →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section class="section section-alt" id="about">
+            <div class="wrap about-grid">
+                <div class="about-intro reveal">
+                    <p class="kicker">About</p>
+                    <h2>Hi, I'm Daryl.</h2>
+                    <p>
+                        I make games, and by day I'm a full stack developer and team lead. I've shipped AR try-on tech,
+                        shader code, rideshare platforms and mobile apps. If you want to build anything React, or
+                        anything multiplayer, get in touch.
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+                        <a class="btn btn-ghost" href="https://calendly.com/darylvalairan/discuss-things-with-me" target="_blank" rel="noopener">Book a call</a>
+                    </div>
+                    <ul class="socials">
+                        <li><a href="https://github.com/Valairan" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/valairan/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://valairan.itch.io/" target="_blank" rel="noopener">itch.io</a></li>
+                        <li><a href="mailto:darylvalairan@outlook.com">Email</a></li>
+                    </ul>
+                </div>
+
+                <div class="timeline reveal">
+                    <article class="job">
+                        <p class="job-when">2025 — now</p>
+                        <h3>Software Developer &amp; Team Lead · <a href="https://tiramesu.ca/" target="_blank" rel="noopener">Tiramesu.ca</a></h3>
+                        <p>Leading design, architecture and development of the Tiramesu rideshare platform, with a focus on end-to-end security and PCI DSS compliance.</p>
+                    </article>
+                    <article class="job">
+                        <p class="job-when">2022 — 2024</p>
+                        <h3>Full Stack Developer · <a href="https://www.loreal.com/en/articles/science-and-technology/beauty-genius/" target="_blank" rel="noopener">ModiFace (L'Oréal)</a></h3>
+                        <p>Built immersive sites on generative AI for language and images, led AR face and hair rendering projects, and wrote shaders for far more realistic makeup.</p>
+                    </article>
+                    <article class="job">
+                        <p class="job-when">2021</p>
+                        <h3>Software Developer Intern · Tata Consultancy Services</h3>
+                        <p>Led AR projects (indoor navigation, auto repair) in Unity and Vuforia. Indoor Navigation started as my own Inframind 2019 entry and was absorbed into the company.</p>
+                    </article>
+                    <article class="job">
+                        <p class="job-when">2018 — 2021</p>
+                        <h3>Full Stack Developer · Sri Aurobindo Society</h3>
+                        <p>Led the team behind an Android and iOS app that helped schools spot students picking up vices. Smoking dropped 20% and drinking 15%. The project I'm proudest of.</p>
+                    </article>
+                    <article class="job job-edu">
+                        <p class="job-when">Education</p>
+                        <p>Georgian College, Mobile Application Development diploma (2022) · Pondicherry University, B.Tech Computer Science &amp; Engineering (2021)</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>© <span id="year">2026</span> Daryl Valairan</span>
+            <a href="mailto:darylvalairan@outlook.com">darylvalairan@outlook.com</a>
+        </div>
+    </footer>
+
+    <!-- ===================== CART DRAWER (Shopify only) ===================== -->
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Cart" aria-hidden="true" inert>
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-button" id="cart-close" type="button" aria-label="Close cart">✕</button>
+        </div>
+        <div class="cart-lines" id="cart-lines"></div>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Subtotal</span><span id="cart-subtotal">—</span></div>
+            <p class="cart-note">Shipping and taxes are calculated at checkout.</p>
+            <a class="btn btn-primary btn-block" id="cart-checkout" href="#" aria-disabled="true">Checkout</a>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="site.config.js"></script>
     <script src="scripts.js"></script>
+    <script src="shop.js"></script>
 </body>
 
 </html>
